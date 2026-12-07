@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Hitchin Bakery</title>
+  <meta name="description" content="Visit Hitchin Bakery at 123 Bakery Lane, Ludhiana, or send us an inquiry for custom cakes, events, and catering." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <span class="eyebrow-label">WE'D LOVE TO HEAR FROM YOU</span>
+        <h1 class="page-hero-title">Visit or Message Us</h1>
+        <p class="page-hero-subtitle">
+          Planning a celebration, corporate dessert bar, or just craving warm pastries? Drop by our bakery or send us a note below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="form-card reveal">
+          <span class="eyebrow-label">SEND A MESSAGE</span>
+          <h2 class="section-title" style="font-size:2rem;margin-bottom:18px;">Let's Plan Something Sweet</h2>
+          <form id="contactForm" class="form-grid" novalidate>
+            <div class="form-grid form-grid--2">
+              <div class="form-group">
+                <label for="contactName" class="form-label">Full Name *</label>
+                <input type="text" id="contactName" class="form-control" placeholder="e.g. Ananya Sharma" required />
+                <span class="form-error" id="errName"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email Address *</label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="you@example.com" required />
+                <span class="form-error" id="errEmail"></span>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid--2">
+              <div class="form-group">
+                <label for="contactPhone" class="form-label">Phone Number</label>
+                <input type="tel" id="contactPhone" class="form-control" placeholder="+91 98765 43210" />
+                <span class="form-error" id="errPhone"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactOccasion" class="form-label">Occasion</label>
+                <select id="contactOccasion" class="form-control">
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="Birthday Cake">Birthday Cake</option>
+                  <option value="Wedding / Anniversary">Wedding / Anniversary</option>
+                  <option value="Corporate Catering">Corporate Catering</option>
+                  <option value="Feedback">Feedback</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Your Message *</label>
+              <textarea id="contactMessage" rows="5" class="form-control" placeholder="Tell us about your event, flavor preferences, or question..." required></textarea>
+              <span class="form-error" id="errMessage"></span>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn-primary">Send Message →</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="info-cards-stack reveal">
+          <div class="info-card">
+            <span class="info-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <h3 style="font-size:1.15rem;margin-bottom:4px;">Visit Our Bakehouse</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;">123 Bakery Lane, Ludhiana, PB</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <span class="info-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div>
+              <h3 style="font-size:1.15rem;margin-bottom:4px;">Call or Email</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;">+91 98765 43210<br />hello@hitchinbakery.com</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <span class="info-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <div>
+              <h3 style="font-size:1.15rem;margin-bottom:4px;">Opening Hours</h3>
+              <p style="color:var(--text-muted);font-size:0.92rem;">Mon – Sun: 8 AM – 10 PM<br />Fresh croissants out at 8:00 AM &amp; 4:00 PM</p>
+            </div>
+          </div>
+
+          <div class="map-embed">
+            <iframe
+              title="Hitchin Bakery Location Map - Ludhiana"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=75.8100%2C30.8800%2C75.8900%2C30.9300&amp;layer=mapnik&amp;marker=30.9010%2C75.8573">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appNewsletter"></div>
+  <div id="appFooter"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

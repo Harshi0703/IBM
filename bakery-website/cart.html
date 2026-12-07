@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart &amp; Checkout — Hitchin Bakery</title>
+  <meta name="description" content="Review your Hitchin Bakery pastry box, choose a delivery date and time, and complete your order." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Cart &amp; Checkout</span>
+        </nav>
+        <span class="eyebrow-label">YOUR PASTRY BOX</span>
+        <h1 class="page-hero-title">Cart &amp; Checkout</h1>
+        <p class="page-hero-subtitle">
+          Enjoy complimentary local delivery in Ludhiana on orders over $35, or pick up warm from our counter.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cart-layout">
+        <div>
+          <div class="cart-list" id="cartList"></div>
+        </div>
+
+        <aside class="form-card reveal">
+          <h2 style="font-size:1.65rem;margin-bottom:16px;">Order Summary</h2>
+          <div id="cartSummaryBody" style="margin-bottom:24px;"></div>
+
+          <form id="checkoutForm" class="form-grid" novalidate>
+            <h3 style="font-size:1.2rem;margin-top:6px;">Delivery Details</h3>
+            <div class="form-group">
+              <label for="checkoutName" class="form-label">Recipient Name *</label>
+              <input type="text" id="checkoutName" class="form-control" placeholder="Full Name" required />
+              <span class="form-error" id="errCheckoutName"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="checkoutPhone" class="form-label">Phone Number *</label>
+              <input type="tel" id="checkoutPhone" class="form-control" placeholder="+91 98765 43210" required />
+              <span class="form-error" id="errCheckoutPhone"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="checkoutAddress" class="form-label">Delivery Address *</label>
+              <textarea id="checkoutAddress" rows="2" class="form-control" placeholder="House/Street, Area, Ludhiana" required></textarea>
+              <span class="form-error" id="errCheckoutAddress"></span>
+            </div>
+
+            <div class="form-grid form-grid--2">
+              <div class="form-group">
+                <label for="deliveryDate" class="form-label">Delivery Date *</label>
+                <input type="date" id="deliveryDate" class="form-control" required />
+                <span class="form-error" id="errCheckoutDate"></span>
+              </div>
+              <div class="form-group">
+                <label for="deliveryTime" class="form-label">Time Slot</label>
+                <select id="deliveryTime" class="form-control">
+                  <option value="Morning (9 AM - 12 PM)">Morning (9 AM – 12 PM)</option>
+                  <option value="Afternoon (12 PM - 4 PM)">Afternoon (12 PM – 4 PM)</option>
+                  <option value="Evening (4 PM - 8 PM)">Evening (4 PM – 8 PM)</option>
+                  <option value="Store Pickup">Store Pickup (123 Bakery Lane)</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;margin-top:6px;">
+              Proceed to Checkout →
+            </button>
+          </form>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="appNewsletter"></div>
+  <div id="appFooter"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

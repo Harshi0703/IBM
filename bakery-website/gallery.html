@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Hitchin Bakery</title>
+  <meta name="description" content="Explore our masonry photo gallery of artisan cakes, laminated pastries, sourdough loaves, and warm cafe moments at Hitchin Bakery." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Gallery</span>
+        </nav>
+        <span class="eyebrow-label">VISUAL SWEETNESS</span>
+        <h1 class="page-hero-title">Bakery Gallery</h1>
+        <p class="page-hero-subtitle">
+          A peek inside our Ludhiana bakehouse — golden croissants cooling on marble racks, tiered wedding cakes, and sunlit coffee tables.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div class="category-tabs" id="galleryFilters" role="tablist" aria-label="Filter gallery photos"></div>
+        </div>
+
+        <div class="gallery-masonry reveal" id="galleryMasonry"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appNewsletter"></div>
+  <div id="appFooter"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Specials — Hitchin Bakery</title>
+  <meta name="description" content="Discover Hitchin Bakery's seasonal creations, best-selling pastries, and bespoke celebration cakes." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Our Specials</span>
+        </nav>
+        <span class="eyebrow-label">CHEF'S SELECTION</span>
+        <h1 class="page-hero-title">Our Specials</h1>
+        <p class="page-hero-subtitle">
+          Limited-batch seasonal tarts, celebration cakes, and signature customer favourites baked fresh every morning.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="festive-banner reveal">
+          <div>
+            <span class="festive-tag">Seasonal Offer · 15% Off Gift Boxes</span>
+            <h2>Artisan Celebration &amp; Pastry Boxes</h2>
+            <p>
+              Curate your own box of 6 French macarons, flaky croissants, or signature cake slices. Wrapped in our signature peach-and-gold ribbon with a handwritten note.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="menu.html" class="btn btn-accent">Shop Pastry Boxes →</a>
+              <a href="custom-order.html" class="btn btn-outline" style="color:var(--white);border-color:rgba(255,255,255,0.45);">Design Custom Cake →</a>
+            </div>
+          </div>
+          <div style="border-radius:160px 160px 28px 28px;overflow:hidden;border:3px solid rgba(217,138,78,0.35);">
+            <img src="images/hero-pastries.jpg" alt="Seasonal pastry assortment on pedestals" style="width:100%;aspect-ratio:4/3;object-fit:cover;" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px;">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div>
+            <h2 class="section-title">Best Sellers &amp; New Creations</h2>
+            <p class="section-subtitle">Click any treat to pick your size or add directly to your box.</p>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="specialsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:16px;">
+      <div class="container">
+        <div class="cta-custom-cake reveal">
+          <div style="max-width:600px;">
+            <span class="eyebrow-label">BESPOKE PATISSERIE</span>
+            <h2 class="section-title" style="margin-bottom:10px;">Dreaming of a Custom Cake?</h2>
+            <p style="color:var(--text-muted);">
+              Birthdays, anniversaries, baby showers, or weddings — choose your sponge flavor, size, shape, inscription, and upload inspiration photos in three simple steps.
+            </p>
+          </div>
+          <a href="custom-order.html" class="btn btn-primary">Order Custom Cake →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appNewsletter"></div>
+  <div id="appFooter"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

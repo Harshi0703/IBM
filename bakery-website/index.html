@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hitchin Bakery — Baked with Love Since 1985</title>
+  <meta name="description" content="Hitchin Bakery — Warm artisan cakes, pastries, croissants, sourdough breads, and freshly brewed coffee in Ludhiana since 1985." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-wave-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow-label">SWEETNESS IN EVERY BITE</span>
+          <h1 class="hero-title">Baked<br />with Love</h1>
+          <p class="hero-desc">
+            A delightful range of cakes, pastries and more, crafted to make your moments sweeter.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+            <a href="menu.html" class="btn btn-primary">Explore Our Menu →</a>
+            <a href="custom-order.html" class="btn btn-outline">Custom Cake →</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <span class="sparkle" style="top:18%;left:4%;" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+          </span>
+          <span class="sparkle sparkle--brown" style="bottom:20%;right:3%;" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+          </span>
+          <div class="hero-arch-frame">
+            <img src="images/hero-pastries.jpg" alt="Vanilla cupcake, layered chocolate truffle cake slice, and golden butter croissant on cream pedestals" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Specials Carousel -->
+    <section class="section" aria-labelledby="specialsHeading">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div>
+            <h2 id="specialsHeading" class="section-title">Our Specials</h2>
+            <p class="section-subtitle">Handpicked favourites, loved by everyone.</p>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="btn-icon-circle" id="specialsPrev" aria-label="Previous specials">←</button>
+            <button type="button" class="btn-icon-circle" id="specialsNext" aria-label="Next specials">→</button>
+          </div>
+        </div>
+
+        <div class="specials-track reveal" id="specialsTrack" aria-label="Special treats carousel"></div>
+      </div>
+    </section>
+
+    <!-- Our Menu Preview -->
+    <section class="section" aria-labelledby="homeMenuHeading">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div>
+            <h2 id="homeMenuHeading" class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Find your favourite treat.</p>
+          </div>
+          <div class="category-tabs" id="homeMenuTabs" role="tablist" aria-label="Menu Categories"></div>
+        </div>
+
+        <div class="menu-showcase-wrapper reveal">
+          <button type="button" class="btn-icon-circle showcase-side-arrow showcase-side-arrow--prev" id="showcasePrev" aria-label="Previous featured treat">←</button>
+          <div class="menu-showcase-box" id="homeMenuShowcase"></div>
+          <button type="button" class="btn-icon-circle showcase-side-arrow showcase-side-arrow--next" id="showcaseNext" aria-label="Next featured treat">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="section" aria-labelledby="homeStoryHeading">
+      <div class="container">
+        <div class="story-home-grid reveal">
+          <div class="story-photo-arch">
+            <img src="images/bakery-interior.jpg" alt="Warm sunlit interior of Hitchin Bakery with oak shelves and pastry displays" loading="lazy" />
+          </div>
+
+          <div class="story-card">
+            <div class="story-card-copy">
+              <h2 id="homeStoryHeading">Our Story</h2>
+              <p>
+                Since 1985, Hitchin Bakery has been spreading happiness through freshly baked treats,
+                warm coffee and sweet moments crafted in small batches every morning.
+              </p>
+              <a href="story.html" class="btn btn-outline btn-sm">Know More →</a>
+            </div>
+
+            <div class="story-stats-col">
+              <div class="story-stat-item">
+                <span class="story-stat-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M12 11V7"/><path d="M12 4a1 1 0 0 0 0 2 1 1 0 0 0 0-2z"/></svg>
+                </span>
+                <div>
+                  <div class="story-stat-value">40+ Years</div>
+                  <div class="story-stat-label">of Baking Bliss</div>
+                </div>
+              </div>
+
+              <div class="story-stat-item">
+                <span class="story-stat-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </span>
+                <div>
+                  <div class="story-stat-value">100K+ Happy</div>
+                  <div class="story-stat-label">Customers</div>
+                </div>
+              </div>
+
+              <div class="story-stat-item">
+                <span class="story-stat-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </span>
+                <div>
+                  <div class="story-stat-value" style="color:var(--accent-deep);">Premium Quality</div>
+                  <div class="story-stat-label">Always</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appNewsletter"></div>
+  <div id="appFooter"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

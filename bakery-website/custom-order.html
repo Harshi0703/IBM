@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Cake Order — Hitchin Bakery</title>
+  <meta name="description" content="Design your bespoke celebration cake with Hitchin Bakery: pick your flavor, size, shape, custom inscription, and inspiration photo." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="appHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="specials.html">Our Specials</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Custom Cake Order</span>
+        </nav>
+        <span class="eyebrow-label">BESPOKE PATISSERIE</span>
+        <h1 class="page-hero-title">Design Your Custom Cake</h1>
+        <p class="page-hero-subtitle">
+          Crafted to order by our master pastry chefs. Customize every layer in three joyful steps.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:860px;">
+        <div class="wizard-steps" aria-label="Order progress">
+          <div class="wizard-step-pill active" data-wizard-step="1">1. Flavor &amp; Sponge</div>
+          <div class="wizard-step-pill" data-wizard-step="2">2. Size &amp; Shape</div>
+          <div class="wizard-step-pill" data-wizard-step="3">3. Message &amp; Date</div>
+        </div>
+
+        <form id="customCakeWizard" class="form-card reveal">
+          <!-- Step 1 -->
+          <div data-step-panel="1">
+            <h2 style="font-size:1.75rem;margin-bottom:8px;">Choose Your Signature Flavor</h2>
+            <p style="color:var(--text-muted);margin-bottom:20px;">All sponges can be prepared eggless on request in Step 3.</p>
+
+            <div class="option-grid" style="margin-bottom:26px;">
+              <div class="option-tile selected" data-option-group="flavor" data-option-value="Belgian Chocolate Truffle">
+                <strong>Belgian Truffle</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Dark ganache layers</div>
+              </div>
+              <div class="option-tile" data-option-group="flavor" data-option-value="Red Velvet Cream Cheese">
+                <strong>Red Velvet</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Tangy cream cheese</div>
+              </div>
+              <div class="option-tile" data-option-group="flavor" data-option-value="Salted Butterscotch Praline">
+                <strong>Butterscotch</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Caramel praline crunch</div>
+              </div>
+              <div class="option-tile" data-option-group="flavor" data-option-value="Madagascar Vanilla Berry">
+                <strong>Vanilla Berry</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Fresh strawberry compote</div>
+              </div>
+            </div>
+
+            <div style="display:flex;justify-content:flex-end;">
+              <button type="button" class="btn btn-primary" id="step1Next">Next: Size &amp; Shape →</button>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div data-step-panel="2" style="display:none;">
+            <h2 style="font-size:1.75rem;margin-bottom:14px;">Select Size &amp; Shape</h2>
+
+            <div class="form-label" style="margin-bottom:10px;">Cake Weight &amp; Servings</div>
+            <div class="option-grid" style="margin-bottom:22px;">
+              <div class="option-tile" data-option-group="size" data-option-value="0.5 Kg (Serves 5–6)" data-option-price="30">
+                <strong>0.5 Kg</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Serves 5–6 · $30</div>
+              </div>
+              <div class="option-tile selected" data-option-group="size" data-option-value="1 Kg (Serves 10–12)" data-option-price="54">
+                <strong>1 Kg</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Serves 10–12 · $54</div>
+              </div>
+              <div class="option-tile" data-option-group="size" data-option-value="2 Kg Two-Tier (Serves 22+)" data-option-price="104">
+                <strong>2 Kg Two-Tier</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">Serves 22+ · $104</div>
+              </div>
+            </div>
+
+            <div class="form-label" style="margin-bottom:10px;">Cake Shape</div>
+            <div class="option-grid" style="margin-bottom:26px;">
+              <div class="option-tile selected" data-option-group="shape" data-option-value="Classic Round">
+                <strong>Classic Round</strong>
+              </div>
+              <div class="option-tile" data-option-group="shape" data-option-value="Elegant Square">
+                <strong>Elegant Square</strong>
+              </div>
+              <div class="option-tile" data-option-group="shape" data-option-value="Romantic Heart">
+                <strong>Romantic Heart</strong>
+              </div>
+            </div>
+
+            <div style="display:flex;justify-content:space-between;gap:12px;">
+              <button type="button" class="btn btn-outline" id="step2Prev">← Back</button>
+              <button type="button" class="btn btn-primary" id="step2Next">Next: Message &amp; Date →</button>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div data-step-panel="3" style="display:none;">
+            <h2 style="font-size:1.75rem;margin-bottom:14px;">Personalize &amp; Schedule</h2>
+
+            <div class="form-grid" style="margin-bottom:24px;">
+              <div class="form-group">
+                <label for="customCakeMsg" class="form-label">Inscription Message on Cake</label>
+                <input type="text" id="customCakeMsg" class="form-control" maxlength="50" placeholder="e.g. Happy Birthday, Meera!" />
+              </div>
+
+              <div class="form-grid form-grid--2">
+                <div class="form-group">
+                  <label for="customCakeDate" class="form-label">Preferred Delivery / Pickup Date</label>
+                  <input type="date" id="customCakeDate" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="customCakeRef" class="form-label">Reference Photo (Optional)</label>
+                  <input type="file" id="customCakeRef" accept="image/*" class="form-control" style="padding:9px 12px;" />
+                </div>
+              </div>
+
+              <img id="customRefPreview" alt="Uploaded cake reference preview" style="display:none;max-height:180px;border-radius:18px;object-fit:cover;margin-top:4px;" />
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;border-top:1px solid var(--border-soft);">
+              <div>
+                <span style="font-size:0.84rem;color:var(--text-muted);">Estimated Total:</span>
+                <strong id="customCakePricePreview" style="font-size:1.4rem;color:var(--accent-deep);margin-left:8px;">$54.00</strong>
+              </div>
+              <div style="display:flex;gap:12px;">
+                <button type="button" class="btn btn-outline" id="step3Prev">← Back</button>
+                <button type="submit" class="btn btn-primary">Add Custom Cake to Cart →</button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="appNewsletter"></div>
+  <div id="appFooter"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
